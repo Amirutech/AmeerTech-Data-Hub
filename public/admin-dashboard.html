@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmeerTech Admin Dashboard</title>
+  <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div>
+      <h2>AMEERTECH DATA HUB</h2>
+      <p>Administration Panel · DEMO MODE</p>
+    </div>
+    <button id="logoutButton">Logout</button>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h1>Admin Dashboard</h1>
+      <p id="adminName">Loading administrator...</p>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card">
+        <p>Total Customers</p>
+        <h2 id="customerCount">—</h2>
+      </article>
+      <article class="stat-card">
+        <p>Total Transactions</p>
+        <h2 id="orderCount">—</h2>
+      </article>
+      <article class="stat-card">
+        <p>Demo Transaction Value</p>
+        <h2 id="totalAmount">—</h2>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Customers</h2>
+
+      <input type="search" id="customerSearch"
+        placeholder="Search customers by name or email...">
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Joined</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="customersTable">
+            <tr><td colspan="4">Loading customers...</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="customerDetails" class="customer-details" hidden>
+        <h3>Customer Details</h3>
+        <div id="customerDetailsContent"></div>
+        <button type="button" id="closeCustomerDetails">
+          Close Details
+        </button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Demo Transactions</h2>
+
+      <input type="search" id="transactionSearch"
+        placeholder="Search by reference, customer or type...">
+
+      <select id="transactionStatusFilter">
+        <option value="">All statuses</option>
+        <option value="preview_only">Preview Only</option>
+        <option value="cancelled">Cancelled</option>
+      </select>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Reference</th>
+              <th>Customer</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTable">
+            <tr><td colspan="7">Loading transactions...</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="transactionDetails" class="customer-details" hidden>
+        <h3>Transaction Details</h3>
+        <div id="transactionDetailsContent"></div>
+
+        <div id="transactionActions">
+          <button type="button" id="cancelTransactionButton">
+            Cancel Demo Transaction
+          </button>
+        </div>
+
+        <h3>Status History</h3>
+        <div id="transactionHistoryContent">
+          No history loaded.
+        </div>
+
+        <button type="button" id="closeTransactionDetails">
+          Close Details
+        </button>
+      </div>
+    </section>
+
+    <p id="dashboardMessage" role="status"></p>
+
+  </main>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>
+
