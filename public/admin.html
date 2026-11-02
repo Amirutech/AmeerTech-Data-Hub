@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmeerTech Admin Login</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="login-card">
+    <div class="logo">AT</div>
+    <p class="brand">AMEERTECH DATA HUB</p>
+    <h1>Admin Login</h1>
+    <p class="subtitle">Sign in to manage your demo platform.</p>
+
+    <div class="demo-label">DEMO MODE</div>
+
+    <form id="loginForm">
+      <label for="username">Admin username</label>
+      <input id="username" name="username" autocomplete="username"
+        required minlength="3" maxlength="30">
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password"
+        autocomplete="current-password" required>
+
+      <button id="loginButton" type="submit">Sign In</button>
+      <p id="message" role="status"></p>
+    </form>
+
+    <a class="back-link" href="/">← Back to main website</a>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
+
